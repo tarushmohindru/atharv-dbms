@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #151611;
+  background: #f7f4ec;
+  font-family: Avenir Next, Avenir, Gill Sans, Trebuchet MS, sans-serif;
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    linear-gradient(90deg, rgba(37, 40, 32, 0.05) 1px, transparent 1px),
+    linear-gradient(rgba(37, 40, 32, 0.05) 1px, transparent 1px),
+    #f7f4ec;
+  background-size: 36px 36px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+.metric-band {
+  background: repeating-linear-gradient(
+    135deg,
+    rgba(18, 108, 103, 0.12),
+    rgba(18, 108, 103, 0.12) 8px,
+    transparent 8px,
+    transparent 18px
+  );
+}
+
+.table-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #b86b3f #eee6d9;
+}
+
